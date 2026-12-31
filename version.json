@@ -1,7 +1,7 @@
 {
-  "versionCode": 1,
-  "versionName": "0.1.0",
-  "notesEs": "Versión inicial de Mokka con verificador automático de actualizaciones.",
-  "notesEn": "Initial Mokka release with built-in update checker.",
+  "versionCode": 2,
+  "versionName": "0.1.1",
+  "notesEs": "El Impostor ahora sigue el orden de tu lista de jugadores, indica quién empieza a dar pistas (nunca el impostor) y evita repetir el mismo jugador inicial.",
+  "notesEn": "The Impostor now follows your player list order, announces who gives the first clue (never the impostor), and avoids repeating the same starting player.",
   "apkUrl": "https://github.com/robertbetancourt/Mokka-Releases/raw/main/releases/Mokka-arm64.apk"
 }
