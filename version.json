@@ -1,0 +1,7 @@
+{
+  "versionCode": 1,
+  "versionName": "0.1.0",
+  "notesEs": "Versión inicial de Mokka con verificador automático de actualizaciones.",
+  "notesEn": "Initial Mokka release with built-in update checker.",
+  "apkUrl": "https://github.com/robertbetancourt/Mokka-Releases/raw/main/releases/Mokka-arm64.apk"
+}
